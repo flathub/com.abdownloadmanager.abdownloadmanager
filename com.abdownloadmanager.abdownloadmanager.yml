@@ -14,7 +14,7 @@ finish-args:
   - --persist=.abdm
 
 modules:
-  - fakepid.yml
+  - snifix.yml
   - jbrsdk.yml
   - name: abdm
     buildsystem: simple
@@ -27,7 +27,7 @@ modules:
       - sed -i s/distributionUrl.*/distributionUrl=gradle-bin.zip/ gradle/wrapper/gradle-wrapper.properties
       - ./gradlew --offline --no-daemon --console=plain --init-script offline.gradle
         createReleaseDistributable
-      - mv desktop/app/build/compose/binaries/main-release/app/ABDownloadManager ${FLATPAK_DEST}/ab-download-manager
+      - cp -r desktop/app/build/compose/binaries/main-release/app/ABDownloadManager/* ${FLATPAK_DEST}/
       - install -Dm755 ${FLATPAK_ID}.sh ${FLATPAK_DEST}/bin/${FLATPAK_ID}
       - install -Dm644 desktop/app/icons/icon.png ${FLATPAK_DEST}/share/icons/hicolor/512x512/apps/${FLATPAK_ID}.png
       - install -Dm644 -t ${FLATPAK_DEST}/share/applications ${FLATPAK_ID}.desktop
@@ -48,4 +48,8 @@ modules:
         path: com.abdownloadmanager.abdownloadmanager.desktop
       - type: file
         path: com.abdownloadmanager.abdownloadmanager.metainfo.xml
+      - type: patch
+        path: autostart-portal.patch
+      - type: patch
+        path: unixsocket.patch
       - gradle-sources.json
