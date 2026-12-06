@@ -1,0 +1,35 @@
+diff --git a/desktop/app/build.gradle.kts b/desktop/app/build.gradle.kts
+index 3fa313dd..32b781d3 100644
+--- a/desktop/app/build.gradle.kts
++++ b/desktop/app/build.gradle.kts
+@@ -46,6 +46,7 @@ dependencies {
+     implementation(libs.markdownRenderer.core)
+     implementation(libs.filekit.dialogs.compose) {
+         exclude(group = "net.java.dev.jna")
++        exclude(group = "com.github.hypfvieh", module = "dbus-java-transport-native-unixsocket")
+     }
+     implementation(libs.proxyVole) {
+         exclude(group = "net.java.dev.jna")
+@@ -162,6 +163,9 @@ nucleus {
+                 iconFile = project.file("icons/icon.png")
+                 menuGroup = menuGroupName
+                 shortcut = true
++                if (Platform.isLinux()) {
++                    jvmArgs("--add-opens=java.base/java.io=ALL-UNNAMED")
++                }
+             }
+             macOS {
+                 iconFile = project.file("icons/icon.icns")
+diff --git a/gradle/libs.versions.toml b/gradle/libs.versions.toml
+index b7d8eddd..1bc0869f 100644
+--- a/gradle/libs.versions.toml
++++ b/gradle/libs.versions.toml
+@@ -108,7 +108,7 @@ jna-core = { module = "net.java.dev.jna:jna", version.ref = "jna" }
+ jna-platform = { module = "net.java.dev.jna:jna-platform", version.ref = "jna" }
+ 
+ dbusJava-core = { module = "com.github.hypfvieh:dbus-java-core", version.ref = "dbus-java" }
+-dbusJava-unixSocket = { module = "com.github.hypfvieh:dbus-java-transport-native-unixsocket", version.ref = "dbus-java" }
++dbusJava-unixSocket = { module = "com.github.hypfvieh:dbus-java-transport-junixsocket", version.ref = "dbus-java" }
+ 
+ pluginAndroidGradle = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+ pluginComposeMultiplatform = { module = "org.jetbrains.compose:compose-gradle-plugin", version.ref = "compose" }
