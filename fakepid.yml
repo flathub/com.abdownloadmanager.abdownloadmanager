@@ -1,8 +1,0 @@
-name: fakepid
-buildsystem: simple
-build-commands:
-  - cc -shared -fPIC -O2 -o fakepid.so fakepid.c -ldl
-  - install -Dm755 fakepid.so ${FLATPAK_DEST}/lib/fakepid.so
-sources:
-  - type: file
-    path: fakepid.c
