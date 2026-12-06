@@ -3870,20 +3870,20 @@
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0/dbus-java-transport-native-unixsocket-5.2.0.jar",
-    "sha256": "efeb82fecd6e176e5e9f63fb6d6775f19c194584bf001fd579a1a5b560bbf061",
-    "dest": "gradle/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0",
-    "dest-filename": "dbus-java-transport-native-unixsocket-5.2.0.jar"
+    "url": "https://repo.maven.apache.org/maven2/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0/dbus-java-transport-junixsocket-5.2.0.jar",
+    "sha256": "0e4fe9abfd19cccb132806656e71f37732288c66db40d2b4eb0defe41ad4eaab",
+    "dest": "gradle/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0",
+    "dest-filename": "dbus-java-transport-junixsocket-5.2.0.jar"
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0/dbus-java-transport-native-unixsocket-5.2.0.pom",
-    "sha256": "32c6a36896c29f93787ef1a9aa5ee5106de443fe433bb5acc0250f2aeb57b265",
-    "dest": "gradle/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0",
-    "dest-filename": "dbus-java-transport-native-unixsocket-5.2.0.pom",
+    "url": "https://repo.maven.apache.org/maven2/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0/dbus-java-transport-junixsocket-5.2.0.pom",
+    "sha256": "706a0cab9eb285fd02c65c0cabcff221a5eac58a77b64028fe55722bb63dd628",
+    "dest": "gradle/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0",
+    "dest-filename": "dbus-java-transport-junixsocket-5.2.0.pom",
     "mirror-urls": [
-      "https://repo1.maven.org/maven2/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0/dbus-java-transport-native-unixsocket-5.2.0.pom",
-      "https://maven-central.storage-download.googleapis.com/maven2/com/github/hypfvieh/dbus-java-transport-native-unixsocket/5.2.0/dbus-java-transport-native-unixsocket-5.2.0.pom"
+      "https://repo1.maven.org/maven2/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0/dbus-java-transport-junixsocket-5.2.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/github/hypfvieh/dbus-java-transport-junixsocket/5.2.0/dbus-java-transport-junixsocket-5.2.0.pom"
     ]
   },
   {
@@ -4203,6 +4203,24 @@
   },
   {
     "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.30.0/error_prone_annotations-2.30.0.jar",
+    "sha256": "144f3aefbd6e27daec55d3753b2c6b13c1afdaf0cf04816cdb564588ed92f1bd",
+    "dest": "gradle/com/google/errorprone/error_prone_annotations/2.30.0",
+    "dest-filename": "error_prone_annotations-2.30.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.30.0/error_prone_annotations-2.30.0.pom",
+    "sha256": "f713849c23b34953e854565dce8aa795cae0c1416611b720c21461322c795f86",
+    "dest": "gradle/com/google/errorprone/error_prone_annotations/2.30.0",
+    "dest-filename": "error_prone_annotations-2.30.0.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/google/errorprone/error_prone_annotations/2.30.0/error_prone_annotations-2.30.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/google/errorprone/error_prone_annotations/2.30.0/error_prone_annotations-2.30.0.pom"
+    ]
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_parent/2.18.0/error_prone_parent-2.18.0.pom",
     "sha256": "47f22e99c7bf466391def16f8377985e5d3ba6f5bbcf65853644805513e15fad",
     "dest": "gradle/com/google/errorprone/error_prone_parent/2.18.0",
@@ -4239,6 +4257,17 @@
     "sha256": "767525d9a81129cd081968382980336327be4162b1e2251a182911daa733c123",
     "dest": "gradle/com/google/errorprone/error_prone_parent/2.3.1",
     "dest-filename": "error_prone_parent-2.3.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.30.0/error_prone_parent-2.30.0.pom",
+    "sha256": "5e8834ccc0e5ed0c72f306c250b518e6ad10d075a9b7b910cf695cba1ee02a2d",
+    "dest": "gradle/com/google/errorprone/error_prone_parent/2.30.0",
+    "dest-filename": "error_prone_parent-2.30.0.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/google/errorprone/error_prone_parent/2.30.0/error_prone_parent-2.30.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/google/errorprone/error_prone_parent/2.30.0/error_prone_parent-2.30.0.pom"
+    ]
   },
   {
     "type": "file",
@@ -4483,6 +4512,104 @@
     "sha256": "7846399b35c7cd642a9b3a000c3e2d62d04eb37a4547b6933cc8b18bcc2f086b",
     "dest": "gradle/com/googlecode/juniversalchardet/juniversalchardet/1.0.3",
     "dest-filename": "juniversalchardet-1.0.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/compiler-annotations/1.7.4/compiler-annotations-1.7.4.jar",
+    "sha256": "8d898c9cdf2cdf64cf3c780bcb9ec0e83da824a087f0cc634bfe8155288afd14",
+    "dest": "gradle/com/kohlschutter/compiler-annotations/1.7.4",
+    "dest-filename": "compiler-annotations-1.7.4.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/compiler-annotations/1.7.4/compiler-annotations-1.7.4.pom",
+    "sha256": "a810abc530b45768530f8afab31bd546e924a4cada9329403797d13315df255f",
+    "dest": "gradle/com/kohlschutter/compiler-annotations/1.7.4",
+    "dest-filename": "compiler-annotations-1.7.4.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/compiler-annotations/1.7.4/compiler-annotations-1.7.4.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/compiler-annotations/1.7.4/compiler-annotations-1.7.4.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket-common/2.10.1/junixsocket-common-2.10.1.jar",
+    "sha256": "19e5f7615ad2293f3532bc3f991b31396c1161834e89d9a6aa0c7def939c6729",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket-common/2.10.1",
+    "dest-filename": "junixsocket-common-2.10.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket-common/2.10.1/junixsocket-common-2.10.1.pom",
+    "sha256": "1cbb0a0e5f1ea9ebcb45f39625368d073bddf96afc7cdcd880166533183956c2",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket-common/2.10.1",
+    "dest-filename": "junixsocket-common-2.10.1.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/junixsocket/junixsocket-common/2.10.1/junixsocket-common-2.10.1.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/junixsocket/junixsocket-common/2.10.1/junixsocket-common-2.10.1.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket-core/2.10.1/junixsocket-core-2.10.1.pom",
+    "sha256": "5f659d3cd7ea2270798e3a078dfd4749bae33102a82f99b6323b471eb31fb2c3",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket-core/2.10.1",
+    "dest-filename": "junixsocket-core-2.10.1.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/junixsocket/junixsocket-core/2.10.1/junixsocket-core-2.10.1.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/junixsocket/junixsocket-core/2.10.1/junixsocket-core-2.10.1.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1/junixsocket-native-common-2.10.1.jar",
+    "sha256": "0126ce0baf1ceb575ef517807d4d2b14b9f32f06180204e12ec73ab4a772567a",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1",
+    "dest-filename": "junixsocket-native-common-2.10.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1/junixsocket-native-common-2.10.1.pom",
+    "sha256": "eef84454159ee0fdb821a0718b95fd5951781b6302aef0bfd66de2d2761d71b4",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1",
+    "dest-filename": "junixsocket-native-common-2.10.1.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1/junixsocket-native-common-2.10.1.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/junixsocket/junixsocket-native-common/2.10.1/junixsocket-native-common-2.10.1.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/junixsocket/junixsocket/2.10.1/junixsocket-2.10.1.pom",
+    "sha256": "f000644a3c1f274bc6707f239b02ab2e095fac878468224b43f19f3e6f02cba7",
+    "dest": "gradle/com/kohlschutter/junixsocket/junixsocket/2.10.1",
+    "dest-filename": "junixsocket-2.10.1.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/junixsocket/junixsocket/2.10.1/junixsocket-2.10.1.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/junixsocket/junixsocket/2.10.1/junixsocket-2.10.1.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/kohlschutter-parent-multirelease/1.7.4/kohlschutter-parent-multirelease-1.7.4.pom",
+    "sha256": "0f85865885e50d648162a17eaa12e24de6788faca0e26c2261f3e84b9585f19c",
+    "dest": "gradle/com/kohlschutter/kohlschutter-parent-multirelease/1.7.4",
+    "dest-filename": "kohlschutter-parent-multirelease-1.7.4.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/kohlschutter-parent-multirelease/1.7.4/kohlschutter-parent-multirelease-1.7.4.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/kohlschutter-parent-multirelease/1.7.4/kohlschutter-parent-multirelease-1.7.4.pom"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/kohlschutter/kohlschutter-parent/1.7.4/kohlschutter-parent-1.7.4.pom",
+    "sha256": "1c64551056b7d957fdbc697f00742066aa4aafd54087d597a3b94427112304ee",
+    "dest": "gradle/com/kohlschutter/kohlschutter-parent/1.7.4",
+    "dest-filename": "kohlschutter-parent-1.7.4.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/com/kohlschutter/kohlschutter-parent/1.7.4/kohlschutter-parent-1.7.4.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/com/kohlschutter/kohlschutter-parent/1.7.4/kohlschutter-parent-1.7.4.pom"
+    ]
   },
   {
     "type": "file",
@@ -8368,6 +8495,24 @@
   },
   {
     "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0/org.eclipse.jdt.annotation-2.3.0.jar",
+    "sha256": "cd2a1e25ac307acbf0019051300afe524b40f277968d143af7382d6bc8068aad",
+    "dest": "gradle/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0",
+    "dest-filename": "org.eclipse.jdt.annotation-2.3.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0/org.eclipse.jdt.annotation-2.3.0.pom",
+    "sha256": "5ef17408a08c9238ba849f346bb200c3f8222678aeaace02ab0e41505edefda4",
+    "dest": "gradle/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0",
+    "dest-filename": "org.eclipse.jdt.annotation-2.3.0.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0/org.eclipse.jdt.annotation-2.3.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/jdt/org.eclipse.jdt.annotation/2.3.0/org.eclipse.jdt.annotation-2.3.0.pom"
+    ]
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/eclipse/jgit/org.eclipse.jgit-parent/7.3.0.202506031305-r/org.eclipse.jgit-parent-7.3.0.202506031305-r.pom",
     "sha256": "12e0a6d4160e05f20614954f84c3e67a6882741850253cac1c74e3fb99d79a34",
     "dest": "gradle/org/eclipse/jgit/org.eclipse.jgit-parent/7.3.0.202506031305-r",
@@ -8658,7 +8803,11 @@
     "url": "https://repo.maven.apache.org/maven2/org/jetbrains/androidx/savedstate/savedstate-compose-desktop/1.3.6/savedstate-compose-desktop-1.3.6.jar",
     "sha256": "0f3d045c5fd7e1301ab6c38cd0778067b0484cf39acac1233be71a723a6a8075",
     "dest": "gradle/org/jetbrains/androidx/savedstate/savedstate-compose-desktop/1.3.6",
-    "dest-filename": "savedstate-compose-desktop-1.3.6.jar"
+    "dest-filename": "savedstate-compose-desktop-1.3.6.jar",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/org/jetbrains/androidx/savedstate/savedstate-compose-desktop/1.3.6/savedstate-compose-desktop-1.3.6.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/androidx/savedstate/savedstate-compose-desktop/1.3.6/savedstate-compose-desktop-1.3.6.jar"
+    ]
   },
   {
     "type": "file",
@@ -13210,6 +13359,28 @@
     "sha256": "10937d44c425984cb8739225d34712e1a3145641ca93ac3f7ef186fa25f6babc",
     "dest": "gradle/org/junit/junit-bom/5.10.3",
     "dest-filename": "junit-bom-5.10.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.module",
+    "sha256": "f7edbe67f22042708c410abc547408e5c476f409f556236a1179221274a2ed2d",
+    "dest": "gradle/org/junit/junit-bom/5.11.0",
+    "dest-filename": "junit-bom-5.11.0.module",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.module",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.module"
+    ]
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.pom",
+    "sha256": "e67459d4882424ac6374f40db1c8f4a2e88946b340ba072c80be932a2be4644d",
+    "dest": "gradle/org/junit/junit-bom/5.11.0",
+    "dest-filename": "junit-bom-5.11.0.pom",
+    "mirror-urls": [
+      "https://repo1.maven.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.pom"
+    ]
   },
   {
     "type": "file",

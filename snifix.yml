@@ -1,0 +1,8 @@
+name: snifix
+buildsystem: simple
+build-commands:
+  - cc -shared -fPIC -O2 -o snifix.so snifix.c -ldl
+  - install -Dm755 snifix.so ${FLATPAK_DEST}/lib/snifix.so
+sources:
+  - type: file
+    path: snifix.c

@@ -7,8 +7,8 @@ build-commands:
   - tar xzf jbrsdk_jcef-*.tar.gz -C /app/lib/jbrsdk --strip-components=1
 sources:
   - type: file
-    url: https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-linux-x64-b635.102.tar.gz
-    sha512: 6c84f979a63766be3c765d293dceddefca3b86856b6e70c2418a115bfd2b84c5ed8f471e6e31639f630d0aca66f1916e286658edc0f20a98e9815cadd6f5080a
+    url: https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-linux-x64-b635.117.tar.gz
+    sha512: b81ea9d7fbccb0c5ad538865cbe104bce4c1657dd8c3014fd4494cfc04f0ca39b1eba9c98367d8f24c8b6d84b558778eb285f64d2dfade7b7d3bdc3a858405ef
     only-arches:
       - x86_64
     x-checker-data:
@@ -23,8 +23,8 @@ sources:
         url-query: |-
           .[] | select(.tag_name == $tag) | .body | [scan("https://cache-redirector[.]jetbrains[.]com/intellij-jbr/jbrsdk_jcef-[0-9.]+-linux-x64-b[0-9.]+[.]tar[.]gz")] | first
   - type: file
-    url: https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-linux-aarch64-b635.102.tar.gz
-    sha512: f59ede2d3ddbd56cc680729000a1152ec3d5dadfbc2f780bbbe692084639dfd1dffc5070ed47ef093823212da23d28d23b276eee8f9367cfa0510fadb58fbaf5
+    url: https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-linux-aarch64-b635.117.tar.gz
+    sha512: 6b29781df97099069427f58be79a39d80bc1a0b229c4af00cf012a1913dff4d9d3d3abc9a3b047712503eb1a154cb253f512065cfe166ceb8f25605289d31cb9
     only-arches:
       - aarch64
     x-checker-data:
