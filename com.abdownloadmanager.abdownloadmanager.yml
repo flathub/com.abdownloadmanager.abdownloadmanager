@@ -12,6 +12,13 @@ finish-args:
   - --talk-name=org.kde.StatusNotifierWatcher
   - --own-name=org.kde.StatusNotifierItem-424242-1
   - --persist=.abdm
+  - --filesystem=xdg-config/google-chrome/NativeMessagingHosts:create
+  - --filesystem=xdg-config/chromium/NativeMessagingHosts:create
+  - --filesystem=xdg-config/BraveSoftware/Brave-Browser/NativeMessagingHosts:create
+  - --filesystem=xdg-config/microsoft-edge/NativeMessagingHosts:create
+  - --filesystem=xdg-config/vivaldi/NativeMessagingHosts:create
+  - --filesystem=xdg-config/opera/NativeMessagingHosts:create
+  - --filesystem=home/.mozilla/native-messaging-hosts:create
 
 modules:
   - snifix.yml
@@ -50,6 +57,4 @@ modules:
         path: com.abdownloadmanager.abdownloadmanager.metainfo.xml
       - type: patch
         path: autostart-portal.patch
-      - type: patch
-        path: unixsocket.patch
       - gradle-sources.json
