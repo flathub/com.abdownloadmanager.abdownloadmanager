@@ -11,7 +11,6 @@ EXPORTS_DIR=$(sed -n 's|^app-path=\(/.*\)/app/.*|\1|p' /.flatpak-info)
 
 # Override path for manifests https://github.com/amir1376/ab-download-manager/blob/master/desktop/app/src/main/kotlin/com/abdownloadmanager/desktop/nativemessaging/NativeMessaging.kt#L58
 
-
 export AB_DOWNLOAD_MANAGER_NATIVE_MESSAGING_EXEC="${EXPORTS_DIR:-/var/lib/flatpak}/exports/bin/com.abdownloadmanager.abdownloadmanager"
 
 if [[ "$1" =~ "$CHROMIUM_ORIGINS" || "$2" == "$FIREFOX_EXTENSIONS" ]]; then
