@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/amir1376/ab-download-manager.git
-        tag: v1.11.4
-        commit: b1d067c9b3c2f069c3b75fae631da9bd1793191e
+        tag: v1.12.0
+        commit: 361e8d2543b31722664b2d3c5b886367ab8e0b29
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
